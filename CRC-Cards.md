@@ -16,6 +16,8 @@ Contains the organizer’s information such as their name. | Entrant |
 Can see list of entrants enrolled for a specific event.
 Can cancel entrants that did not sign up for an event.
 Can export the final list of enrolled entrants in CSV format.
+
+
 Can send notifications to all entrants on the waiting list, selected entrants, and cancelled entrants |
 
 | Entrant |  |
@@ -120,3 +122,46 @@ Provide poster for display |
 | Store start and end time | Event  |
 | Validate start < end | Organizer |
 | Check if registration is open | Registration |
+| AuthService |  |
+| :--- | :---: |
+| RESPONSIBILITIES: | COLLABORATORS:|
+Identify entrant by device ID | DeviceIdentity |
+Auto-login returning user | Entrant |
+Create new entrant if device is new |
+
+| QRCodeScanner |  |
+| :--- | :---: |
+| RESPONSIBILITIES: | COLLABORATORS:|
+Decode scanned QR code | EventRepository |
+Validate QR data |
+Retrieve corresponding event | Event |
+
+| EventRepository |  |
+| :--- | :---: |
+| RESPONSIBILITIES: | COLLABORATORS:|
+Store event data | Event |
+Retrieve event by ID | QRCodeGenerator |
+Handle event not found cases | QRCodeScanner |
+
+| EventCreationService |  |
+| :--- | :---: |
+| RESPONSIBILITIES: | COLLABORATORS:|
+Build new event from organizer input | Organizer |
+Save event | Event |
+Ensure unique event ID | EventRepository |
+
+| MapService |  |
+| :--- | :---: |
+| RESPONSIBILITIES: | COLLABORATORS:|
+Convert join locations into map markers | WaitingList |
+Provide map-ready data for organizer | Organizer |
+
+| PosterService |  |
+| :--- | :---: |
+| RESPONSIBILITIES: | COLLABORATORS:|
+Upload poster | Organizer |
+Update/replace poster | Event |
+Validate poster format/size | Poster |
+
+
+
