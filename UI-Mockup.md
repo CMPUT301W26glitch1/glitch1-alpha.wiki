@@ -1,5 +1,8 @@
 # Final UI Mockup
 ## Storyboard Sequences
+### Entrant UI:
+[Entrant UI figma link](https://www.figma.com/design/Rjx43fDVMwvwrHFQhTwoyU/Lottery-Event-Mockup-UI--Copy-?node-id=2002-729&t=CJRQKQMCQGXVkAYL-1)
+
 ### Organizer UI:
 [Organizer UI figma link](https://www.figma.com/design/JQ7pvIuNJtAMAmdSi8p9KH/Lottery-Event-Mockup-UI?node-id=0-1&t=IFwl2ReTDC3mvEqf-1)
 
