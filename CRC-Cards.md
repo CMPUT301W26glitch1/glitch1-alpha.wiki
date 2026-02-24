@@ -122,6 +122,7 @@ Provide poster for display |
 | Store start and end time | Event  |
 | Validate start < end | Organizer |
 | Check if registration is open | Registration |
+
 | AuthService |  |
 | :--- | :---: |
 | RESPONSIBILITIES: | COLLABORATORS:|
