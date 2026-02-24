@@ -26,5 +26,4 @@ Can remove events, profiles, and images.
 Can browse events, profiles, and images.
 Can remove organizers that violate app policy.
 Can review logs of all notifications sent to entrants by organizers
- |
 
