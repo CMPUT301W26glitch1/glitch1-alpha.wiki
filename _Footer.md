@@ -12,12 +12,14 @@
 
 | Profile |  |
 | :--------------| :---------------|
+| Responsibility: | Collaborators: |
 | Store personal information such as name, email and phone number | Entrant  |
 | Update personal information |  |
 | Delete the user profile |  |
 
 | InvitationSystem |  |
 | :--------------| :---------------|
+| Responsibility: | Collaborators: |
 | Send invitations to entrants | Entrant  |
 | Allow entrants to accept invitations | Event  |
 | Allow entrants to decline invitations |  |
@@ -26,10 +28,12 @@
 
 | LotterySystem |  |
 | :--------------| :---------------|
+| Responsibility: | Collaborators: |
 | Store lottery selection criteria or guidelines | Entrant  |
 | Provide entrants with this information | Event |
 
 | GeoLocationPolicy |  |
 | :--------------| :---------------|
+| Responsibility: | Collaborators: |
 | Store whether geolocation is required | Event  |
 | Validate location requirement when joining waiting list | WaitingList |
