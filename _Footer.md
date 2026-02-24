@@ -1,6 +1,6 @@
 
 | WaitingListSystem |  |
-|--------------|---------------|
+| :--------------| :---------------|
 | Add entrant to the waiting list | Entrant  |
 | Remove entrant from the waiting list | Event  |
 | Store the list of entrants for an event |  |
