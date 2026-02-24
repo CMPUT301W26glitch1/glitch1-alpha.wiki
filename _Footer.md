@@ -3,10 +3,11 @@
 | :--------------| :---------------|
 | Add entrant to the waiting list | Entrant  |
 | Remove entrant from the waiting list | Event  |
-| Store the list of entrants for an event |  |
+| Store the list of entrants for an event | GeoLocationPolicy |
 | Provide other entrants a chance to be selected when a selected entrant declines an invitation |  |
 | Provide the total number of entrants on the waiting list |  |
-
+| Store join location (if enabled) |  |
+| Enforce optional capacity limit |  |
 
 | Profile |  |
 | :--------------| :---------------|
@@ -26,3 +27,8 @@
 | :--------------| :---------------|
 | Store lottery selection criteria or guidelines | Entrant  |
 | Provide entrants with this information | Event |
+
+| GeoLocationPolicy |  |
+| :--------------| :---------------|
+| Store whether geolocation is required | Event  |
+| Validate location requirement when joining waiting list | WaitingList |
