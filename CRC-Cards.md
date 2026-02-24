@@ -124,7 +124,7 @@ Provide poster for display |
 | Check if registration is open | Registration |
 
 | AuthService |  |
-| :--- | :---: |
+| :--------------| :---------------|
 | RESPONSIBILITIES: | COLLABORATORS:|
 Identify entrant by device ID | DeviceIdentity |
 Auto-login returning user | Entrant |
