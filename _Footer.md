@@ -37,3 +37,10 @@
 | Responsibility: | Collaborators: |
 | Store whether geolocation is required | Event  |
 | Validate location requirement when joining waiting list | WaitingList |
+
+| Registration |  |
+| :--------------| :---------------|
+| Responsibility: | Collaborators: |
+| Create registration for entrant | Event  |
+| Prevent duplicate registration | Entrant |
+| Store registration status | RegistrationPeriod |
