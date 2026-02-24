@@ -22,11 +22,11 @@ Can send notifications to all entrants on the waiting list, selected entrants, a
 | :--- | :---: |
 | RESPONSIBILITIES: | COLLABORATORS:|
 Join the waiting list for an event | Event |
-Leave the waiting list for an event | 
-View available events and join waiting lists
-Provide and update their profile information
-Receive and view notifications
-Accept an invitation for an event
+Leave the waiting list for an event | WaitingListSystem |
+View available events and join waiting lists | Profile |
+Provide and update their profile information | NotificationSystem |
+Receive and view notifications| InvitationSystem |
+Accept an invitation for an event| LotterySystem |
 Decline an invitation for an event
 View the lottery selection criteria or process |
 
@@ -34,7 +34,7 @@ View the lottery selection criteria or process |
 | :--- | :---: |
 | RESPONSIBILITIES: | COLLABORATORS:|
 Contains the event’s information such as the name, list of entrants enrolled, waiting list, organizer | Entrant |
-Promote next entrant from waiting list
+Promote next entrant from waiting list | WaitingListSystem |
 Store event settings (geolocation required, waiting list limit)
 Store and provide event poster
 Link to lottery selection criteria |
@@ -66,3 +66,57 @@ Provide QR image for poster |
 | RESPONSIBILITIES: | COLLABORATORS: |
 Store poster reference (image URI/file path) | Event |
 Provide poster for display |
+
+
+| WaitingListSystem |  |
+| :--------------| :---------------|
+| RESPONSIBILITIES: | COLLABORATORS: |
+| Add entrant to the waiting list | Entrant  |
+| Remove entrant from the waiting list | Event  |
+| Store the list of entrants for an event | GeoLocationPolicy |
+| Provide other entrants a chance to be selected when a selected entrant declines an invitation |  |
+| Provide the total number of entrants on the waiting list |  |
+| Store join location (if enabled) |  |
+| Enforce optional capacity limit |  |
+
+| Profile |  |
+| :--------------| :---------------|
+| RESPONSIBILITIES: | COLLABORATORS: |
+| Store personal information such as name, email and phone number | Entrant  |
+| Update personal information |  |
+| Delete the user profile |  |
+
+| InvitationSystem |  |
+| :--------------| :---------------|
+| RESPONSIBILITIES: | COLLABORATORS: |
+| Send invitations to entrants | Entrant  |
+| Allow entrants to accept invitations | Event  |
+| Allow entrants to decline invitations |  |
+| Store invitation details (such as accepted or declined) for entrants |  |
+| Record when an entrant declines an invitation |  |
+
+| LotterySystem |  |
+| :--------------| :---------------|
+| RESPONSIBILITIES: | COLLABORATORS: |
+| Store lottery selection criteria or guidelines | Entrant  |
+| Provide entrants with this information | Event |
+
+| GeoLocationPolicy |  |
+| :--------------| :---------------|
+| RESPONSIBILITIES: | COLLABORATORS: |
+| Store whether geolocation is required | Event  |
+| Validate location requirement when joining waiting list | WaitingList |
+
+| Registration |  |
+| :--------------| :---------------|
+| RESPONSIBILITIES: | COLLABORATORS: |
+| Create registration for entrant | Event  |
+| Prevent duplicate registration | Entrant |
+| Store registration status | RegistrationPeriod |
+
+| RegistrationPeriod |  |
+| :--------------| :---------------|
+| RESPONSIBILITIES: | COLLABORATORS: |
+| Store start and end time | Event  |
+| Validate start < end | Organizer |
+| Check if registration is open | Registration |
