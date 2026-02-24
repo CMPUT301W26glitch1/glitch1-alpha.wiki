@@ -14,4 +14,15 @@
 | Update personal information |  |
 | Delete the user profile |  |
 
+| InvitationSystem |  |
+| :--------------| :---------------|
+| Send invitations to entrants | Entrant  |
+| Allow entrants to accept invitations | Event  |
+| Allow entrants to decline invitations |  |
+| Store invitation details (such as accepted or declined) for entrants |  |
+| Record when an entrant declines an invitation |  |
 
+| LotterySystem |  |
+| :--------------| :---------------|
+| Store lottery selection criteria or guidelines | Entrant  |
+| Provide entrants with this information | Event |
