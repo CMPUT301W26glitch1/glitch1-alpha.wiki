@@ -44,3 +44,10 @@
 | Create registration for entrant | Event  |
 | Prevent duplicate registration | Entrant |
 | Store registration status | RegistrationPeriod |
+
+| RegistrationPeriod |  |
+| :--------------| :---------------|
+| Responsibility: | Collaborators: |
+| Store start and end time | Event  |
+| Validate start < end | Organizer |
+| Check if registration is open | Registration |
