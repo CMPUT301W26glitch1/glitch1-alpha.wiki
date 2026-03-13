@@ -1,0 +1,64 @@
+Feb 3
+
+Do all requirements
+
+
+Feedback form
+Counts toward participation unless valid reason
+Commit history
+Meetings short -> show up!
+Discuss plan going forward
+
+Lottery app
+Change a little of features
+90% of features should be there
+
+
+Feb 10
+Add risk and priority to stories
+High risk (break branch, affects someone else code) = communicate to team
+Google docs -> board
+Board = good 😀
+
+Do next week:
+Read requirements
+go through requirements together
+make google docs with all tasks
+Assign work
+
+Feedback form more important, not just commits
+Look at commits if there are issues (feedback form)
+Feedback form = important 💯
+
+Meeting Thursday after 7-8 ish 🕢
+
+
+Feb 24
+Look at comments by TA
+How to convert the figma to java code
+Look at milestone again
+UI vs functionality
+Organizer first?
+Half of user stories done
+Add some tests for project part 3
+Merge early
+Make sure it builds properly before playing around with it
+Minimize wasting own time and load for other person
+If A depends on B, both work on B first
+
+Peer review forms due at 5 tomorrow (25th)
+
+
+Mar 3
+Break things down as much as possible
+have it on the board
+See who's working on specific parts
+Make app unique (WOW 🤩)
+MInimum UML diagram = part 3 stuff
+Some part 4 stuff
+Issue tab not just user stories
+Backlog and ready to do
+Pipeline = one of first thingz
+
+Next week onwards, no LAB, only meetings
+Good time to work on it because everyone is here
