@@ -62,3 +62,22 @@ Pipeline = one of first thingz
 
 Next week onwards, no LAB, only meetings
 Good time to work on it because everyone is here
+
+### Mar 10
+Joseph:
+Description and planning for entrant section
+
+Esteban:
+Description and planning for entrant section
+Made a list of user issues for their section to prioritise
+
+Ayman:
+Worked on admin UI
+Got screen working
+
+Vadish:
+Worked on layout screens of organizer sections.
+
+Raiyan:
+Worked on admin section of code
+
