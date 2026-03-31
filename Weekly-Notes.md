@@ -81,3 +81,25 @@ Worked on layout screens of organizer sections.
 Raiyan:
 Worked on admin section of code
 
+
+Mar 24
+More stuff = more conflicts
+Prepared when merging
+Get pipeline running properly
+Make more TESTS!!!
+Communication! 👍
+Transparency
+
+Mar 31 - Project due next week!! 😨
+Clone repo at time due and marking based on cloned repo
+Demo-stuff can be push until demo
+Format for presentation should be skit
+For clients or investors
+Time limit: 5mins, actual presentation should be 3 mins
+TA ask questions, prof ask questions, Get TA to ask questions that would make us look good 😀
+Time ourselves, 20-30 secs each, Don't go through everything, just what makes the app cool/special
+HDMI cable required, bring everything else you need
+Emulator could be so, pick the right laptop
+PRACTICE beforehand!!
+
+
