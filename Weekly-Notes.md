@@ -1,4 +1,4 @@
-Feb 3
+### Feb 3
 
 Do all requirements
 
@@ -14,7 +14,7 @@ Change a little of features
 90% of features should be there
 
 
-Feb 10
+### Feb 10
 Add risk and priority to stories
 High risk (break branch, affects someone else code) = communicate to team
 Google docs -> board
@@ -33,7 +33,7 @@ Feedback form = important 💯
 Meeting Thursday after 7-8 ish 🕢
 
 
-Feb 24
+### Feb 24
 Look at comments by TA
 How to convert the figma to java code
 Look at milestone again
@@ -49,7 +49,7 @@ If A depends on B, both work on B first
 Peer review forms due at 5 tomorrow (25th)
 
 
-Mar 3
+### Mar 3
 Break things down as much as possible
 have it on the board
 See who's working on specific parts
@@ -82,7 +82,7 @@ Raiyan:
 Worked on admin section of code
 
 
-Mar 24
+### Mar 24
 More stuff = more conflicts
 Prepared when merging
 Get pipeline running properly
@@ -90,7 +90,7 @@ Make more TESTS!!!
 Communication! 👍
 Transparency
 
-Mar 31 - Project due next week!! 😨
+### Mar 31 - Project due next week!! 😨
 Clone repo at time due and marking based on cloned repo
 Demo-stuff can be push until demo
 Format for presentation should be skit
